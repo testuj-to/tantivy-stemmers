@@ -4,4 +4,4 @@ version = "0.3.0"
 edition = "2021"
 
 [dependencies]
-tantivy-tokenizer-api = "0.3.0"
+tantivy-tokenizer-api = "0.7.0"
